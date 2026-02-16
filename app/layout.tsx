@@ -1,0 +1,57 @@
+import type { Metadata } from "next";
+import { Inter, Manrope } from "next/font/google";
+import Link from "next/link";
+
+import { FloatingWhatsApp } from "@/components/floating-whatsapp";
+import { SiteHeader } from "@/components/site-header";
+
+import "./globals.css";
+
+const bodyFont = Inter({
+  subsets: ["latin"],
+  variable: "--font-body"
+});
+
+const headingFont = Manrope({
+  subsets: ["latin"],
+  variable: "--font-heading"
+});
+
+export const metadata: Metadata = {
+  title: "Fisio Advance by Zoi | Madrid presencial",
+  description:
+    "Formación presencial para fisioterapeutas enfocada en tratamientos de columna vertebral y aplicabilidad clínica."
+};
+
+export default function RootLayout({
+  children
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="es">
+      <body className={`${bodyFont.variable} ${headingFont.variable} min-h-screen font-sans`}>
+        <style>{`
+          h1,h2,h3,h4,.font-heading { font-family: var(--font-heading), sans-serif; }
+          body,.font-body { font-family: var(--font-body), sans-serif; }
+        `}</style>
+        <SiteHeader />
+        <main>{children}</main>
+        <footer className="border-t border-border bg-white">
+          <div className="container-shell flex flex-col gap-3 py-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+            <p>Fisio Advance by Zoi · Formación presencial no universitaria.</p>
+            <div className="flex items-center gap-4">
+              <Link href="/privacidad" className="hover:text-primary">
+                Privacidad
+              </Link>
+              <Link href="/aviso-legal" className="hover:text-primary">
+                Aviso legal
+              </Link>
+            </div>
+          </div>
+        </footer>
+        <FloatingWhatsApp />
+      </body>
+    </html>
+  );
+}

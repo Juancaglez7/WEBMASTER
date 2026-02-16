@@ -1,0 +1,58 @@
+# MVP Web informativa - Fisio Advance by Zoi (Madrid)
+
+## Arranque
+
+```bash
+npm install
+npm run dev -- --hostname localhost --port 3001
+```
+
+La app quedará disponible en `http://localhost:3001`.
+
+## Dónde cambiar WhatsApp
+
+1. Copia `.env.example` a `.env.local`.
+2. Define:
+
+```env
+WHATSAPP_NUMBER="34XXXXXXXXX"
+```
+
+3. La lógica del enlace está en `lib/whatsapp.ts`.
+
+## Dónde editar datos
+
+- Módulos/calendario: `data/modules.ts`
+- Ponentes: `data/speakers.ts`
+- Tipos compartidos: `data/types.ts`
+
+Relación entre módulos y ponentes por `speakerId`.
+
+## Estructura de páginas
+
+- `/` Home
+- `/programa` listado de módulos
+- `/programa/[slug]` detalle dinámico por módulo
+- `/ponentes` listado de ponentes y módulos asociados
+- `/contacto` CTA principal de WhatsApp
+- `/privacidad` y `/aviso-legal`
+
+## Assets principales
+
+- Logo de cabecera: `public/logo-master.svg`
+- Imagen hero home: `public/hero-columna.jpg`
+
+## Documentación de continuidad
+
+- Índice docs: `docs/README.md`
+- Arquitectura: `docs/PROJECT_OVERVIEW.md`
+- Progreso histórico: `docs/PROGRESS.md`
+- Operación del proyecto: `docs/RUNBOOK.md`
+- Próximos pasos: `docs/BACKLOG.md`
+
+## Checklist de iteración
+
+- Completar contenido final por módulo (`objetivos`, `qué aprenderás`, `aplicación clínica`).
+- Sustituir placeholders por fotos reales de ponentes y branding.
+- Añadir dossier real y habilitar botón de descarga.
+- Conectar analítica de conversiones (clics WhatsApp, scroll, CTA por sección).
