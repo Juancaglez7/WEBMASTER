@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "version:create": "bash scripts/create-version.sh",
+    "version:list": "bash scripts/list-versions.sh",
+    "version:restore": "bash scripts/rollback-to-version.sh"
   },
   "dependencies": {
     "lucide-react": "^0.475.0",

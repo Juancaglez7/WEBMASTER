@@ -49,6 +49,21 @@ Relación entre módulos y ponentes por `speakerId`.
 - Progreso histórico: `docs/PROGRESS.md`
 - Operación del proyecto: `docs/RUNBOOK.md`
 - Próximos pasos: `docs/BACKLOG.md`
+- Versionado y rollback: `docs/VERSIONING.md`
+
+## Control de versiones (snapshots)
+
+```bash
+# listar versiones guardadas
+npm run version:list
+
+# crear snapshot estable (tag)
+npm run version:create -- 0.2.0 "Descripción corta"
+git push origin main --tags
+
+# recuperar una versión en rama de rollback
+npm run version:restore -- v0.1.0
+```
 
 ## Checklist de iteración
 

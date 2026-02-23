@@ -46,6 +46,22 @@ WHATSAPP_NUMBER="34XXXXXXXXX"
 1. Subir archivo a `public/dossier.pdf`.
 2. Cambiar estado del botón en `app/page.tsx`.
 
+### Crear snapshot de versión estable
+
+```bash
+npm run build
+npm run version:create -- 0.2.0 "Descripción de cambios"
+git push origin main --tags
+```
+
+### Recuperar versión anterior
+
+```bash
+npm run version:restore -- v0.1.0
+```
+
+Referencia completa: `docs/VERSIONING.md`
+
 ## Checklist previo a despliegue
 
 1. `npm run build` sin errores.
