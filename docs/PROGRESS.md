@@ -1,15 +1,31 @@
 # Progress Log
 
+## 2026-02-23
+
+### Implementado
+
+- Actualización de naming oficial del programa a "Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje · by zoi spine program".
+- Integración de imágenes reales del equipo docente en Home y en `/ponentes`.
+- Ajuste de recorte de imágenes a formato cuadrado (`aspect-square`) con foco facial por docente.
+- Creación de carrusel dinámico de empresas colaboradoras y reutilización en Home y `/programa`.
+- Capa de datos de partners añadida en `data/partners.ts`.
+- Terminología de interfaz unificada: "docentes" en navegación, módulos y secciones.
+- Revisión editorial de roles y biografías de docentes para homogeneizar tono y corregir acentuación.
+
+### Validación
+
+- Build de producción verificado sin errores tras los cambios de contenido y UI.
+
 ## 2026-02-16
 
 ### Implementado
 
 - Setup completo de proyecto Next.js + TypeScript + Tailwind.
-- Estructura de datos en `/data` para módulos y ponentes.
+- Estructura de datos en `/data` para módulos y docentes.
 - Rutas principales y ruta dinámica `/programa/[slug]`.
 - Integración de CTAs WhatsApp en hero, secciones, páginas internas y botón flotante.
-- Home completa con hero, beneficios, calendario, ponentes, FAQs y CTA final.
-- Páginas de programa, detalle módulo, ponentes, contacto y legales.
+- Home completa con hero, beneficios, calendario, docentes, FAQs y CTA final.
+- Páginas de programa, detalle módulo, docentes, contacto y legales.
 - README inicial de arranque y edición de datos.
 
 ### Seguridad y compatibilidad

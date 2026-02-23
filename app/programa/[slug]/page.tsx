@@ -37,7 +37,7 @@ export default function ModulePage({ params }: ModulePageProps) {
       <section className="mt-6 surface-card p-7 sm:p-10">
         <p className="text-sm font-semibold text-primary">{currentModule.dates}</p>
         <h1 className="mt-2 text-4xl font-extrabold tracking-tight sm:text-5xl">{currentModule.title}</h1>
-        <p className="mt-3 text-muted">Ponente: {speaker?.name ?? "Por definir"}</p>
+        <p className="mt-3 text-muted">Docente: {speaker?.name ?? "Por definir"}</p>
 
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           <article className="rounded-xl border border-border bg-surface p-4">

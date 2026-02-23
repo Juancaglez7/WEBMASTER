@@ -1,6 +1,7 @@
 import { Cpu, FlaskConical, Layers3 } from "lucide-react";
 import Link from "next/link";
 
+import { PartnersCarousel } from "@/components/partners-carousel";
 import { WhatsAppLink } from "@/components/whatsapp-link";
 import { modules } from "@/data/modules";
 import { speakers } from "@/data/speakers";
@@ -43,7 +44,7 @@ export default function ProgramPage() {
               <article key={module.slug} className="surface-card surface-card-hover p-5">
                 <p className="text-sm font-semibold text-primary">{module.dates}</p>
                 <h2 className="mt-1 text-xl font-semibold">{module.title}</h2>
-                <p className="mt-1 text-sm text-muted">Ponente: {speaker?.name ?? "Por definir"}</p>
+                <p className="mt-1 text-sm text-muted">Docente: {speaker?.name ?? "Por definir"}</p>
                 <p className="mt-3 text-sm text-muted">{module.summary}</p>
                 <Link href={`/programa/${module.slug}`} className="mt-4 inline-flex items-center text-sm font-semibold text-primary hover:underline">
                   Ver módulo {index + 1}
@@ -52,6 +53,10 @@ export default function ProgramPage() {
             );
           })}
         </div>
+      </section>
+
+      <section className="mt-12">
+        <PartnersCarousel title="Empresas colaboradoras del programa" />
       </section>
 
       <section className="mt-12 rounded-3xl border border-primary/25 bg-white p-7 sm:p-10">

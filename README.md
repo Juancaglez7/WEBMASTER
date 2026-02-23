@@ -23,17 +23,17 @@ WHATSAPP_NUMBER="34XXXXXXXXX"
 ## Dónde editar datos
 
 - Módulos/calendario: `data/modules.ts`
-- Ponentes: `data/speakers.ts`
+- Docentes: `data/speakers.ts`
 - Tipos compartidos: `data/types.ts`
 
-Relación entre módulos y ponentes por `speakerId`.
+Relación entre módulos y docentes por `speakerId`.
 
 ## Estructura de páginas
 
 - `/` Home
 - `/programa` listado de módulos
 - `/programa/[slug]` detalle dinámico por módulo
-- `/ponentes` listado de ponentes y módulos asociados
+- `/ponentes` listado de docentes y módulos asociados
 - `/contacto` CTA principal de WhatsApp
 - `/privacidad` y `/aviso-legal`
 
@@ -68,6 +68,6 @@ npm run version:restore -- v0.1.0
 ## Checklist de iteración
 
 - Completar contenido final por módulo (`objetivos`, `qué aprenderás`, `aplicación clínica`).
-- Sustituir placeholders por fotos reales de ponentes y branding.
+- Sustituir placeholders por fotos reales del equipo docente y branding.
 - Añadir dossier real y habilitar botón de descarga.
 - Conectar analítica de conversiones (clics WhatsApp, scroll, CTA por sección).

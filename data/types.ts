@@ -3,6 +3,8 @@ export type Speaker = {
   name: string;
   role: string;
   bio: string;
+  image: string;
+  imagePosition?: string;
 };
 
 export type Module = {

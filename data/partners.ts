@@ -1,0 +1,7 @@
+export const partners = [
+  { name: "Zoi", logo: "/partners/zoi.png" },
+  { name: "Storz Medical", logo: "/partners/storz-medical.png" },
+  { name: "Mindray", logo: "/partners/mindray.png" },
+  { name: "Helios Medical", logo: "/partners/helios-medical.png" },
+  { name: "EPI", logo: "/partners/epi.PNG" }
+];

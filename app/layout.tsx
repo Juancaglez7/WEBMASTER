@@ -18,7 +18,7 @@ const headingFont = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Fisio Advance by Zoi | Madrid presencial",
+  title: "Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje | by zoi spine program",
   description:
     "Formación presencial para fisioterapeutas enfocada en tratamientos de columna vertebral y aplicabilidad clínica."
 };
@@ -39,7 +39,7 @@ export default function RootLayout({
         <main>{children}</main>
         <footer className="border-t border-border bg-white">
           <div className="container-shell flex flex-col gap-3 py-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
-            <p>Fisio Advance by Zoi · Formación presencial no universitaria.</p>
+            <p>Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje · by zoi spine program.</p>
             <div className="flex items-center gap-4">
               <Link href="/privacidad" className="hover:text-primary">
                 Privacidad

@@ -8,7 +8,7 @@ import { WhatsAppLink } from "./whatsapp-link";
 const links = [
   { href: "/", label: "Inicio" },
   { href: "/programa", label: "Programa" },
-  { href: "/ponentes", label: "Ponentes" },
+  { href: "/ponentes", label: "Docentes" },
   { href: "/contacto", label: "Contacto" }
 ];
 
@@ -19,13 +19,13 @@ export function SiteHeader() {
         <Link href="/" className="flex items-center gap-2" aria-label="Ir al inicio">
           <Image
             src="/logo-master.svg"
-            alt="Logo del master"
+            alt="Logo del posgrado"
             width={34}
             height={34}
             className="h-8 w-8 rounded-md border border-border bg-surface p-0.5"
             priority
           />
-          <span className="hidden font-semibold tracking-tight sm:inline">Fisio Advance by Zoi</span>
+          <span className="hidden font-semibold tracking-tight sm:inline">by zoi spine program</span>
         </Link>
         <nav className="flex items-center gap-3 text-xs text-muted sm:gap-5 sm:text-sm" aria-label="Principal">
           {links.map((item) => (

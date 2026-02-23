@@ -2,6 +2,7 @@ import { ArrowRight, CalendarClock, CheckCircle2, Cpu, GraduationCap, MapPin, Mi
 import Image from "next/image";
 import Link from "next/link";
 
+import { PartnersCarousel } from "@/components/partners-carousel";
 import { WhatsAppLink } from "@/components/whatsapp-link";
 import { modules } from "@/data/modules";
 import { speakers } from "@/data/speakers";
@@ -42,7 +43,7 @@ const benefits = [
 
 const faqs = [
   {
-    question: "¿Este postgrado es universitario?",
+    question: "¿Este posgrado es universitario?",
     answer: "No. Es una formación de especialización profesional para fisioterapeutas, con enfoque práctico presencial."
   },
   {
@@ -87,10 +88,11 @@ export default function HomePage() {
                 Presencial · Madrid
               </span>
               <h1 className="max-w-4xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-                Fisio Advance by Zoi
+                Posgrado en Fisioterapia Integrativa
                 <br />
-                en tratamientos de columna vertebral
+                y Abordaje Clínico del Neuroeje
               </h1>
+              <p className="mt-3 text-base font-semibold text-primary sm:text-lg">by zoi spine program</p>
               <p className="mt-6 max-w-2xl text-base text-muted sm:text-lg">
                 Formación intensiva para fisioterapeutas con metodología clínica, tecnología de vanguardia y aplicabilidad desde el primer módulo.
               </p>
@@ -122,7 +124,7 @@ export default function HomePage() {
       <section className="container-shell py-12 sm:py-16">
         <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
-            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Qué es este postgrado</h2>
+            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Qué es este posgrado</h2>
             <p className="mt-4 text-muted">
               Un itinerario presencial no universitario orientado a fisioterapeutas que quieren profundizar en evaluación, intervención manual, ejercicio activo y técnicas avanzadas en columna.
             </p>
@@ -162,6 +164,10 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="container-shell pb-12 sm:pb-16">
+        <PartnersCarousel />
+      </section>
+
       <section id="calendario" className="container-shell py-12 sm:py-16">
         <div className="flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-end">
           <div>
@@ -182,7 +188,7 @@ export default function HomePage() {
                   {module.dates}
                 </p>
                 <h3 className="mt-3 text-xl font-semibold">{module.title}</h3>
-                <p className="mt-1 text-sm text-muted">Ponente: {speaker?.name ?? "Por definir"}</p>
+                <p className="mt-1 text-sm text-muted">Docente: {speaker?.name ?? "Por definir"}</p>
                 <p className="mt-3 text-sm text-muted">{module.summary}</p>
                 <Link href={`/programa/${module.slug}`} className="mt-4 inline-flex items-center text-sm font-semibold text-primary hover:underline">
                   Ver detalle del módulo
@@ -196,11 +202,19 @@ export default function HomePage() {
 
       <section className="bg-white py-12 sm:py-16">
         <div className="container-shell">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Ponentes</h2>
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Equipo docente</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {speakers.map((speaker) => (
               <article key={speaker.id} className="surface-card surface-card-hover p-5">
-                <div className="h-12 w-12 rounded-xl border border-border bg-surface" aria-hidden="true" />
+                <div className="relative aspect-square overflow-hidden rounded-xl border border-border bg-surface">
+                  <Image
+                    src={speaker.image}
+                    alt={speaker.name}
+                    fill
+                    className="object-cover"
+                    style={{ objectPosition: speaker.imagePosition ?? "50% 18%" }}
+                  />
+                </div>
                 <h3 className="mt-4 text-lg font-semibold">{speaker.name}</h3>
                 <p className="mt-1 text-sm font-medium text-primary">{speaker.role}</p>
                 <p className="mt-2 text-sm text-muted">{speaker.bio}</p>

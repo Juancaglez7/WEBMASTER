@@ -23,7 +23,7 @@ Landing informativa para conversión a WhatsApp de Fisio Advance by Zoi, un post
 ### Datos
 
 - `data/modules.ts`: módulos y calendario
-- `data/speakers.ts`: ponentes
+- `data/speakers.ts`: docentes
 - `data/types.ts`: tipos compartidos
 
 Relación por `speakerId`.

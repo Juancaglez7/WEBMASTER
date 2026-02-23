@@ -1,5 +1,5 @@
 const defaultMessage =
-  "Hola, quiero información / reservar plaza para Fisio Advance by Zoi (Madrid presencial).";
+  "Hola, quiero información / reservar plaza para el Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje (by zoi spine program, Madrid presencial).";
 
 export const getWhatsAppUrl = (customText?: string) => {
   const rawNumber = process.env.WHATSAPP_NUMBER ?? "34XXXXXXXXX";
