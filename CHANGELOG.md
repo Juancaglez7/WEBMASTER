@@ -12,6 +12,8 @@ All notable changes to this project will be documented in this file.
 - Ajustes de cabecera: más presencia del logo, eliminación de texto junto al logo y retirada de enlace duplicado a Inicio.
 - Ampliación de sección FAQ con mayor profundidad de contenido y placeholders editoriales.
 - Estructura extendida de páginas de módulo con bloques provisionales de introducción, objetivos, aprendizajes, aplicación clínica y metodología.
+- Rediseño visual de frontend en Home y Programa con dirección editorial, nueva jerarquía tipográfica y lenguaje UI más distintivo.
+- Revisión de sistema visual global (tokens, superficies, botones y fondo) para reducir apariencia genérica.
 
 ## [v0.1.0] - 2026-02-16
 

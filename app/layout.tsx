@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Manrope } from "next/font/google";
+import { Fraunces, Manrope } from "next/font/google";
 import Link from "next/link";
 
 import { FloatingWhatsApp } from "@/components/floating-whatsapp";
@@ -7,12 +7,12 @@ import { SiteHeader } from "@/components/site-header";
 
 import "./globals.css";
 
-const bodyFont = Inter({
+const bodyFont = Manrope({
   subsets: ["latin"],
   variable: "--font-body"
 });
 
-const headingFont = Manrope({
+const headingFont = Fraunces({
   subsets: ["latin"],
   variable: "--font-heading"
 });

@@ -11,32 +11,32 @@ import { ctaByIndex } from "@/lib/whatsapp";
 const benefits = [
   {
     title: "Razonamiento clínico avanzado",
-    description: "Aprende a decidir con criterio en patología vertebral compleja desde la primera sesión.",
+    description: "Aprende a tomar decisiones complejas con criterio clínico y seguridad terapéutica.",
     icon: Stethoscope
   },
   {
     title: "Tecnología de última generación",
-    description: "Integración real de ecografía, neuromodulación y herramientas premium-tech.",
+    description: "Integra ecografía, neuromodulación y herramientas premium-tech en tu práctica.",
     icon: Cpu
   },
   {
     title: "Aplicación inmediata",
-    description: "Cada módulo está orientado a práctica clínica directa y resultados medibles.",
+    description: "Cada módulo está diseñado para trasladarse a consulta desde el primer día.",
     icon: CheckCircle2
   },
   {
-    title: "Enfoque seguro y estructurado",
-    description: "Protocolos claros para abordar pacientes con dolor cervical, torácico y lumbosacro.",
+    title: "Protocolos estructurados",
+    description: "Abordajes claros para zona cervical, torácica y lumbosacra.",
     icon: ShieldCheck
   },
   {
-    title: "Casos clínicos guiados",
-    description: "Metodología basada en casos reales para mejorar precisión diagnóstica y terapéutica.",
+    title: "Casos clínicos reales",
+    description: "Trabajo clínico basado en escenarios reales y razonamiento aplicado.",
     icon: Microscope
   },
   {
-    title: "Mentorización docente",
-    description: "Aprende de referentes con experiencia clínica y docente en columna vertebral.",
+    title: "Docencia de alto nivel",
+    description: "Equipo docente con experiencia asistencial y académica consolidada.",
     icon: GraduationCap
   }
 ];
@@ -48,7 +48,7 @@ const faqs = [
   },
   {
     question: "¿Dónde se imparte?",
-    answer: "En formato presencial en Madrid, con sesiones intensivas por módulo."
+    answer: "En formato presencial en Madrid, con seminarios intensivos por módulos."
   },
   {
     question: "¿Cuál es el precio?",
@@ -59,105 +59,102 @@ const faqs = [
     answer: "Consultar por WhatsApp."
   },
   {
-    question: "¿Puedo reservar plaza ya?",
-    answer: "Sí. Puedes escribir por WhatsApp para solicitar información y reservar plaza. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    question: "¿Se puede reservar plaza antes de cerrar el programa completo?",
+    answer: "Sí. Puedes contactar por WhatsApp para resolver dudas y reservar plaza. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   },
   {
-    question: "¿Hay requisitos previos?",
-    answer: "Está orientado a fisioterapeutas que buscan especialización clínica en columna vertebral y neuroeje. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    question: "¿Cómo es la metodología formativa?",
+    answer: "Se combina práctica guiada, análisis de casos y criterios de decisión clínica. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   },
   {
-    question: "¿Incluye material adicional?",
-    answer: "Sí, habrá material de apoyo y dossier académico. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor."
+    question: "¿Qué nivel de aplicabilidad tiene en consulta?",
+    answer: "El contenido está orientado a transferencia inmediata al entorno asistencial. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   },
   {
-    question: "¿Cómo recibo detalles finales de inscripción?",
-    answer: "Todo el proceso se gestiona por WhatsApp para una atención rápida y personalizada. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    question: "¿Habrá material de apoyo y dossier?",
+    answer: "Sí, está prevista la entrega de material complementario por módulo. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   },
   {
-    question: "¿Qué metodología se utiliza durante el programa?",
-    answer: "Metodología práctica con casos clínicos, razonamiento terapéutico y aplicación de tecnología clínica avanzada. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    question: "¿Las plazas son limitadas?",
+    answer: "Sí. El formato busca mantener grupos de trabajo controlados para garantizar calidad docente. Lorem ipsum dolor sit amet."
   },
   {
-    question: "¿Se trabaja con casos reales de consulta?",
-    answer: "Sí, el enfoque está orientado a la práctica clínica y a la toma de decisiones en escenarios reales. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
-  },
-  {
-    question: "¿Cómo se organiza el seguimiento entre módulos?",
-    answer: "Se plantean contenidos progresivos para facilitar continuidad y transferencia clínica entre seminarios. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
-  },
-  {
-    question: "¿Hay plazas limitadas?",
-    answer: "Sí, las plazas son limitadas para garantizar una experiencia formativa de alta calidad. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    question: "¿Cómo se gestiona la inscripción final?",
+    answer: "Todo el proceso se gestiona por WhatsApp para una atención directa y personalizada."
   }
 ];
 
 export default function HomePage() {
   return (
     <div>
-      <section className="container-shell py-14 sm:py-20">
-        <div className="surface-card overflow-hidden border-primary/20 bg-white shadow-premium">
-          <div className="grid gap-0 lg:grid-cols-[1.05fr_0.95fr]">
-            <div className="p-7 sm:p-10">
-              <span className="mb-6 inline-flex items-center rounded-full border border-border bg-surface px-3 py-1 text-xs font-semibold text-muted">
-                <MapPin className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
-                Presencial · Madrid
-              </span>
-              <h1 className="max-w-4xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-                Posgrado en Fisioterapia Integrativa
-                <br />
-                y Abordaje Clínico del Neuroeje
-              </h1>
-              <p className="mt-3 text-base font-semibold text-primary sm:text-lg">by Zoi Spine Program</p>
-              <p className="mt-6 max-w-2xl text-base text-muted sm:text-lg">
-                Formación intensiva para fisioterapeutas con metodología clínica, tecnología de vanguardia y aplicabilidad desde el primer módulo.
-              </p>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <WhatsAppLink label={ctaByIndex(0)} />
-                <Link href="#calendario" className="button-secondary">
-                  Ver calendario
-                  <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
-                </Link>
+      <section className="container-shell py-12 sm:py-16">
+        <div className="surface-card grid overflow-hidden border-primary/20 bg-white lg:grid-cols-[1.1fr_0.9fr]">
+          <div className="relative p-7 sm:p-10">
+            <div className="absolute -left-20 -top-20 h-56 w-56 rounded-full bg-primary/10 blur-2xl" aria-hidden="true" />
+            <span className="relative mb-6 inline-flex items-center rounded-full border border-border bg-surface px-3 py-1 text-xs font-semibold text-muted">
+              <MapPin className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
+              Presencial · Madrid
+            </span>
+            <h1 className="relative max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+              Posgrado en Fisioterapia Integrativa
+              <br />
+              y Abordaje Clínico del Neuroeje
+            </h1>
+            <p className="mt-3 text-sm font-semibold uppercase tracking-[0.18em] text-primary">by Zoi Spine Program</p>
+            <p className="mt-6 max-w-2xl text-base text-muted sm:text-lg">
+              Formación presencial para fisioterapeutas con enfoque clínico avanzado, tecnología aplicada y metodología orientada a resultados.
+            </p>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <WhatsAppLink label={ctaByIndex(0)} />
+              <Link href="#calendario" className="button-secondary">
+                Ver calendario
+                <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="mt-8 grid max-w-lg grid-cols-2 gap-3 text-sm">
+              <div className="rounded-2xl border border-border bg-surface px-4 py-3">
+                <p className="font-semibold text-text">7 módulos</p>
+                <p className="text-muted">de Nov 2026 a May 2027</p>
+              </div>
+              <div className="rounded-2xl border border-border bg-surface px-4 py-3">
+                <p className="font-semibold text-text">Formato intensivo</p>
+                <p className="text-muted">clínico y aplicado</p>
               </div>
             </div>
-            <div className="relative min-h-[280px] border-t border-border lg:min-h-full lg:border-l lg:border-t-0">
-              <Image
-                src="/hero-columna.jpg"
-                alt="Fisioterapeuta realizando tratamiento de columna en consulta clínica."
-                fill
-                className="object-cover"
-                priority
-              />
-              <div
-                aria-hidden="true"
-                className="absolute inset-0 bg-gradient-to-tr from-primary/20 via-transparent to-transparent"
-              />
-            </div>
+          </div>
+
+          <div className="relative min-h-[320px] border-t border-border lg:min-h-full lg:border-l lg:border-t-0">
+            <Image
+              src="/hero-columna.jpg"
+              alt="Fisioterapeuta realizando valoración clínica de columna"
+              fill
+              className="object-cover"
+              priority
+            />
+            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-text/45 via-transparent to-transparent" />
           </div>
         </div>
       </section>
 
-      <section className="container-shell py-12 sm:py-16">
-        <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+      <section className="container-shell pb-12 sm:pb-16">
+        <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
-            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Qué es este posgrado</h2>
+            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Una formación clínica con enfoque real de consulta</h2>
             <p className="mt-4 text-muted">
-              Un itinerario presencial no universitario orientado a fisioterapeutas que quieren profundizar en evaluación, intervención manual, ejercicio activo y técnicas avanzadas en columna.
+              Este posgrado no universitario está diseñado para fisioterapeutas que buscan elevar su capacidad de valoración e intervención en columna y neuroeje.
             </p>
             <p className="mt-3 text-muted">
-              Diseñado con estética y enfoque premium-tech, combina evidencia clínica, práctica guiada y aplicabilidad real para elevar tu nivel asistencial.
+              La propuesta combina razonamiento clínico, tecnología de última generación y práctica guiada para consolidar un criterio terapéutico robusto.
             </p>
           </div>
-          <div className="surface-card border-border/80 bg-surface p-6">
+          <div className="surface-card border-primary/20 bg-gradient-to-br from-primary/10 to-white p-6">
             <h3 className="text-xl font-semibold">Descargar dossier</h3>
-            <p className="mt-2 text-sm text-muted">
-              Pronto disponible con temario completo y detalles académicos.
-            </p>
+            <p className="mt-2 text-sm text-muted">Acceso provisional. Se habilitará la versión final en la siguiente actualización.</p>
             <button
               type="button"
               disabled
               aria-disabled="true"
-              className="mt-5 inline-flex cursor-not-allowed items-center rounded-xl border border-border bg-white px-4 py-2.5 text-sm font-semibold text-muted"
+              className="mt-5 inline-flex cursor-not-allowed items-center rounded-full border border-border bg-white px-4 py-2.5 text-sm font-semibold text-muted"
             >
               Descargar dossier (próximamente)
             </button>
@@ -171,7 +168,9 @@ export default function HomePage() {
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {benefits.map(({ icon: Icon, title, description }) => (
               <article key={title} className="surface-card surface-card-hover p-5">
-                <Icon className="h-5 w-5 text-primary" aria-hidden="true" />
+                <div className="inline-flex rounded-xl border border-primary/20 bg-primary/10 p-2">
+                  <Icon className="h-5 w-5 text-primary" aria-hidden="true" />
+                </div>
                 <h3 className="mt-3 text-lg font-semibold">{title}</h3>
                 <p className="mt-2 text-sm text-muted">{description}</p>
               </article>
@@ -180,15 +179,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="container-shell pb-12 sm:pb-16">
-        <PartnersCarousel />
+      <section className="container-shell py-12 sm:py-16">
+        <PartnersCarousel title="Tecnología y colaboradores del programa" />
       </section>
 
-      <section id="calendario" className="container-shell py-12 sm:py-16">
+      <section id="calendario" className="container-shell pb-12 sm:pb-16">
         <div className="flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-end">
           <div>
             <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Calendario de módulos</h2>
-            <p className="mt-3 text-muted">Bloques intensivos presenciales centrados en columna vertebral.</p>
+            <p className="mt-3 text-muted">Secuencia intensiva diseñada para progresar de la valoración al abordaje clínico avanzado.</p>
           </div>
           <Link href="/programa" className="button-secondary">
             Ver programa completo
@@ -222,7 +221,7 @@ export default function HomePage() {
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {speakers.map((speaker) => (
               <article key={speaker.id} className="surface-card surface-card-hover p-5">
-                <div className="relative aspect-square overflow-hidden rounded-xl border border-border bg-surface">
+                <div className="relative aspect-square overflow-hidden rounded-2xl border border-border bg-surface">
                   <Image
                     src={speaker.image}
                     alt={speaker.name}
@@ -241,22 +240,22 @@ export default function HomePage() {
       </section>
 
       <section className="container-shell py-12 sm:py-16">
-        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">FAQs</h2>
+        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Preguntas frecuentes</h2>
         <div className="mt-8 space-y-3">
           {faqs.map((faq) => (
-            <details key={faq.question} className="surface-card group p-5">
+            <details key={faq.question} className="surface-card group p-5 open:border-primary/30 open:bg-surface/40">
               <summary className="cursor-pointer list-none pr-8 text-base font-semibold marker:hidden">{faq.question}</summary>
-              <p className="mt-2 text-sm text-muted">{faq.answer}</p>
+              <p className="mt-3 text-sm text-muted">{faq.answer}</p>
             </details>
           ))}
         </div>
       </section>
 
       <section className="container-shell pb-12 sm:pb-16">
-        <div className="rounded-3xl border border-primary/25 bg-gradient-to-r from-primary/10 to-white p-7 sm:p-10">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">¿Listo para especializarte en columna?</h2>
+        <div className="rounded-3xl border border-primary/25 bg-gradient-to-r from-primary/15 via-white to-surface p-7 sm:p-10">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Da el siguiente paso en tu especialización clínica</h2>
           <p className="mt-3 max-w-2xl text-muted">
-            Solicita información o reserva tu plaza directamente por WhatsApp. Precio y horarios detallados disponibles por contacto directo.
+            Solicita información o reserva tu plaza por WhatsApp. Detalles de precio y horarios disponibles por contacto directo.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
             <WhatsAppLink label={ctaByIndex(1)} />

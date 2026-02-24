@@ -1,5 +1,20 @@
 # Progress Log
 
+## 2026-02-24
+
+### Implementado
+
+- Rediseño de frontend orientado a diferenciar la estética del sitio y evitar apariencia genérica.
+- Home reconstruida con mejor jerarquía visual, composición editorial y bloques de conversión más sólidos.
+- Página de Programa renovada para mantener coherencia visual con Home y reforzar lectura por módulos.
+- Cabecera refinada con navegación en cápsula, marca secundaria y mejor presencia global.
+- Ajustes del sistema visual en `app/globals.css` (fondos, radios, sombras y estilo de botones).
+- Actualización tipográfica en layout para elevar personalidad visual de la interfaz.
+
+### Validación
+
+- Build de producción verificado sin errores tras el rediseño.
+
 ## 2026-02-23
 
 ### Implementado

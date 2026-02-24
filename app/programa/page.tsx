@@ -1,4 +1,4 @@
-import { Cpu, FlaskConical, Layers3 } from "lucide-react";
+import { ArrowRight, Cpu, FlaskConical, Layers3 } from "lucide-react";
 import Link from "next/link";
 
 import { PartnersCarousel } from "@/components/partners-carousel";
@@ -7,32 +7,45 @@ import { modules } from "@/data/modules";
 import { speakers } from "@/data/speakers";
 import { ctaByIndex } from "@/lib/whatsapp";
 
+const pillars = [
+  {
+    title: "Metodología estructurada",
+    description: "Secuencia progresiva por competencias clínicas para maximizar transferencia asistencial.",
+    icon: Layers3
+  },
+  {
+    title: "Casos clínicos reales",
+    description: "Resolución guiada de escenarios reales para entrenar criterio y precisión terapéutica.",
+    icon: FlaskConical
+  },
+  {
+    title: "Integración tecnológica",
+    description: "Aplicación clínica de herramientas avanzadas en entornos asistenciales actuales.",
+    icon: Cpu
+  }
+];
+
 export default function ProgramPage() {
   return (
     <div className="container-shell py-12 sm:py-16">
-      <section>
-        <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">Programa formativo</h1>
-        <p className="mt-4 max-w-3xl text-muted">
-          Itinerario premium-tech con formación presencial en Madrid, orientada a razonamiento clínico, práctica aplicada y uso de tecnología en consulta.
+      <section className="surface-card border-primary/20 bg-gradient-to-br from-white via-surface to-white p-7 sm:p-10">
+        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-primary">Itinerario formativo</p>
+        <h1 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">Programa del posgrado</h1>
+        <p className="mt-4 max-w-3xl text-muted sm:text-lg">
+          Un recorrido intensivo, presencial y clínicamente orientado para fisioterapeutas que buscan profundizar en columna y neuroeje con criterios de alta precisión.
         </p>
       </section>
 
-      <section className="mt-9 grid gap-4 md:grid-cols-3">
-        <article className="surface-card p-5">
-          <Layers3 className="h-5 w-5 text-primary" aria-hidden="true" />
-          <h2 className="mt-3 text-lg font-semibold">Metodología estructurada</h2>
-          <p className="mt-2 text-sm text-muted">Secuencia progresiva por competencias clínicas para máxima transferencia asistencial.</p>
-        </article>
-        <article className="surface-card p-5">
-          <FlaskConical className="h-5 w-5 text-primary" aria-hidden="true" />
-          <h2 className="mt-3 text-lg font-semibold">Casos clínicos reales</h2>
-          <p className="mt-2 text-sm text-muted">Aplicación de técnicas y toma de decisiones en escenarios frecuentes de consulta.</p>
-        </article>
-        <article className="surface-card p-5">
-          <Cpu className="h-5 w-5 text-primary" aria-hidden="true" />
-          <h2 className="mt-3 text-lg font-semibold">Integración tecnológica</h2>
-          <p className="mt-2 text-sm text-muted">Uso de herramientas avanzadas para mejorar precisión, seguridad y resultados clínicos.</p>
-        </article>
+      <section className="mt-8 grid gap-4 md:grid-cols-3">
+        {pillars.map(({ icon: Icon, title, description }) => (
+          <article key={title} className="surface-card p-5">
+            <div className="inline-flex rounded-xl border border-primary/20 bg-primary/10 p-2">
+              <Icon className="h-5 w-5 text-primary" aria-hidden="true" />
+            </div>
+            <h2 className="mt-3 text-lg font-semibold">{title}</h2>
+            <p className="mt-2 text-sm text-muted">{description}</p>
+          </article>
+        ))}
       </section>
 
       <section className="mt-10">
@@ -42,12 +55,13 @@ export default function ProgramPage() {
 
             return (
               <article key={module.slug} className="surface-card surface-card-hover p-5">
-                <p className="text-sm font-semibold text-primary">{module.dates}</p>
+                <p className="text-sm font-semibold text-primary">Módulo {index + 1} · {module.dates}</p>
                 <h2 className="mt-1 text-xl font-semibold">{module.title}</h2>
                 <p className="mt-1 text-sm text-muted">Docente: {speaker?.name ?? "Por definir"}</p>
                 <p className="mt-3 text-sm text-muted">{module.summary}</p>
                 <Link href={`/programa/${module.slug}`} className="mt-4 inline-flex items-center text-sm font-semibold text-primary hover:underline">
-                  Ver módulo {index + 1}
+                  Ver estructura del módulo
+                  <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
                 </Link>
               </article>
             );

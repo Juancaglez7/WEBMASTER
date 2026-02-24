@@ -21,7 +21,7 @@ export function PartnersCarousel({ title = "Marcas colaboradoras" }: PartnersCar
           {duplicated.map((partner, index) => (
             <article
               key={`${partner.name}-${index}`}
-              className="flex h-20 w-40 shrink-0 items-center justify-center rounded-xl border border-border bg-surface px-4"
+              className="flex h-20 w-40 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface px-4 grayscale transition duration-300 hover:grayscale-0"
               aria-label={partner.name}
             >
               <Image
