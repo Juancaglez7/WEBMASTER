@@ -11,6 +11,10 @@
 - Capa de datos de partners añadida en `data/partners.ts`.
 - Terminología de interfaz unificada: "docentes" en navegación, módulos y secciones.
 - Revisión editorial de roles y biografías de docentes para homogeneizar tono y corregir acentuación.
+- Ajuste de cabecera: más presencia del logo, eliminación de texto junto al logo y retirada de enlace duplicado a Inicio.
+- Corrección de branding a "by Zoi Spine Program" en capas clave.
+- FAQ ampliado con más preguntas y respuestas provisionales para validar la estructura de contenido.
+- Estructura de detalle de módulos enriquecida en `/programa/[slug]` con bloques provisionales y soporte de datos en `data/module-details.ts`.
 
 ### Validación
 

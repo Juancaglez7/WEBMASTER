@@ -60,19 +60,35 @@ const faqs = [
   },
   {
     question: "¿Puedo reservar plaza ya?",
-    answer: "Sí. Puedes escribir por WhatsApp para solicitar información y reservar plaza."
+    answer: "Sí. Puedes escribir por WhatsApp para solicitar información y reservar plaza. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   },
   {
     question: "¿Hay requisitos previos?",
-    answer: "Orientado a fisioterapeutas que buscan especialización clínica en columna vertebral."
+    answer: "Está orientado a fisioterapeutas que buscan especialización clínica en columna vertebral y neuroeje. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   },
   {
     question: "¿Incluye material adicional?",
-    answer: "Sí, habrá material de apoyo y dossier académico."
+    answer: "Sí, habrá material de apoyo y dossier académico. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor."
   },
   {
     question: "¿Cómo recibo detalles finales de inscripción?",
-    answer: "Todo el proceso se gestiona por WhatsApp para una atención rápida y personalizada."
+    answer: "Todo el proceso se gestiona por WhatsApp para una atención rápida y personalizada. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    question: "¿Qué metodología se utiliza durante el programa?",
+    answer: "Metodología práctica con casos clínicos, razonamiento terapéutico y aplicación de tecnología clínica avanzada. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    question: "¿Se trabaja con casos reales de consulta?",
+    answer: "Sí, el enfoque está orientado a la práctica clínica y a la toma de decisiones en escenarios reales. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    question: "¿Cómo se organiza el seguimiento entre módulos?",
+    answer: "Se plantean contenidos progresivos para facilitar continuidad y transferencia clínica entre seminarios. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    question: "¿Hay plazas limitadas?",
+    answer: "Sí, las plazas son limitadas para garantizar una experiencia formativa de alta calidad. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   }
 ];
 
@@ -92,7 +108,7 @@ export default function HomePage() {
                 <br />
                 y Abordaje Clínico del Neuroeje
               </h1>
-              <p className="mt-3 text-base font-semibold text-primary sm:text-lg">by zoi spine program</p>
+              <p className="mt-3 text-base font-semibold text-primary sm:text-lg">by Zoi Spine Program</p>
               <p className="mt-6 max-w-2xl text-base text-muted sm:text-lg">
                 Formación intensiva para fisioterapeutas con metodología clínica, tecnología de vanguardia y aplicabilidad desde el primer módulo.
               </p>

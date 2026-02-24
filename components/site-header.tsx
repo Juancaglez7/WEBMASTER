@@ -6,7 +6,6 @@ import { ctaByIndex } from "@/lib/whatsapp";
 import { WhatsAppLink } from "./whatsapp-link";
 
 const links = [
-  { href: "/", label: "Inicio" },
   { href: "/programa", label: "Programa" },
   { href: "/ponentes", label: "Docentes" },
   { href: "/contacto", label: "Contacto" }
@@ -15,17 +14,16 @@ const links = [
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-white/90 backdrop-blur">
-      <div className="container-shell flex h-16 items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-2" aria-label="Ir al inicio">
+      <div className="container-shell flex h-20 items-center justify-between gap-4">
+        <Link href="/" className="flex items-center" aria-label="Ir al inicio">
           <Image
             src="/logo-master.svg"
             alt="Logo del posgrado"
-            width={34}
-            height={34}
-            className="h-8 w-8 rounded-md border border-border bg-surface p-0.5"
+            width={56}
+            height={56}
+            className="h-11 w-11 rounded-lg border border-border bg-surface p-1 sm:h-12 sm:w-12"
             priority
           />
-          <span className="hidden font-semibold tracking-tight sm:inline">by zoi spine program</span>
         </Link>
         <nav className="flex items-center gap-3 text-xs text-muted sm:gap-5 sm:text-sm" aria-label="Principal">
           {links.map((item) => (

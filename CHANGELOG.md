@@ -4,11 +4,14 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
-- Renombrado de marca a "Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje · by zoi spine program".
+- Renombrado de marca a "Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje · by Zoi Spine Program".
 - Integración de imágenes reales del equipo docente en Home y página de docentes.
 - Nuevo carrusel dinámico de empresas colaboradoras en Home y Programa.
 - Sustitución global de la terminología "ponentes" por "docentes".
 - Unificación editorial de roles y biografías con acentuación y tono profesional homogéneo.
+- Ajustes de cabecera: más presencia del logo, eliminación de texto junto al logo y retirada de enlace duplicado a Inicio.
+- Ampliación de sección FAQ con mayor profundidad de contenido y placeholders editoriales.
+- Estructura extendida de páginas de módulo con bloques provisionales de introducción, objetivos, aprendizajes, aplicación clínica y metodología.
 
 ## [v0.1.0] - 2026-02-16
 
