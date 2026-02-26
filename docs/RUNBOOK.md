@@ -41,11 +41,6 @@ WHATSAPP_NUMBER="34XXXXXXXXX"
 - `data/modules.ts`
 - `data/speakers.ts`
 
-### Añadir dossier real
-
-1. Subir archivo a `public/dossier.pdf`.
-2. Cambiar estado del botón en `app/page.tsx`.
-
 ### Crear snapshot de versión estable
 
 ```bash

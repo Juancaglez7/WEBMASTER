@@ -1,4 +1,4 @@
-# MVP Web informativa - Fisio Advance by Zoi (Madrid)
+# MVP Web informativa - Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje (Madrid)
 
 ## Arranque
 
@@ -41,6 +41,7 @@ Relación entre módulos y docentes por `speakerId`.
 
 - Logo de cabecera: `public/logo-master.svg`
 - Imagen hero home: `public/hero-columna.jpg`
+- Imágenes de módulos: `public/modules/*.jpg`
 
 ## Documentación de continuidad
 
@@ -69,5 +70,4 @@ npm run version:restore -- v0.1.0
 
 - Completar contenido final por módulo (`objetivos`, `qué aprenderás`, `aplicación clínica`).
 - Sustituir placeholders por fotos reales del equipo docente y branding.
-- Añadir dossier real y habilitar botón de descarga.
 - Conectar analítica de conversiones (clics WhatsApp, scroll, CTA por sección).

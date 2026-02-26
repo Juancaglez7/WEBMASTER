@@ -10,7 +10,8 @@ export function PartnersCarousel({ title = "Marcas colaboradoras" }: PartnersCar
   const duplicated = [...partners, ...partners];
 
   return (
-    <section className="rounded-3xl border border-border bg-white px-4 py-6 sm:px-6 sm:py-7">
+    <section className="surface-card overflow-hidden border-primary/20 bg-gradient-to-br from-white via-surface to-white px-4 py-6 sm:px-6 sm:py-7">
+      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary">Partners tecnológicos</p>
       <h3 className="text-lg font-semibold tracking-tight">{title}</h3>
       <p className="mt-1 text-sm text-muted">Tecnología y colaboración clínica aplicada al posgrado.</p>
 

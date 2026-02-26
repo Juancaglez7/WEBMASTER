@@ -4,7 +4,7 @@
 
 :root {
   --color-primary: #12a696;
-  --color-surface: #f4f8f7;
+  --color-surface: #f2f7f6;
   --color-text: #102127;
   --color-border: #d3e1de;
   --color-muted: #58706b;
@@ -18,15 +18,13 @@ html,
 body {
   margin: 0;
   padding: 0;
-  background:
-    radial-gradient(circle at 85% 0%, rgba(18, 166, 150, 0.14), transparent 35%),
-    radial-gradient(circle at 0% 50%, rgba(16, 33, 39, 0.06), transparent 30%),
-    linear-gradient(180deg, #f9fcfb 0%, #eef6f4 100%);
+  background: linear-gradient(180deg, #f9fcfb 0%, #f3f8f6 100%);
   color: var(--color-text);
 }
 
 body {
   font-feature-settings: "rlig" 1, "calt" 1;
+  line-height: 1.6;
 }
 
 a {
@@ -52,20 +50,63 @@ main {
     @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
   }
 
+  .section-pattern {
+    background-image:
+      radial-gradient(circle at 25% 24%, rgba(18, 166, 150, 0.09), transparent 22%),
+      linear-gradient(rgba(16, 33, 39, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(16, 33, 39, 0.04) 1px, transparent 1px);
+    background-size: auto, 44px 44px, 44px 44px;
+    background-position: center;
+    mask-image: radial-gradient(circle at center, black 30%, transparent 90%);
+  }
+
   .surface-card {
-    @apply rounded-3xl border border-border bg-white shadow-card transition-all duration-300;
+    @apply rounded-[26px] border border-border bg-white shadow-card transition-all duration-300;
   }
 
   .surface-card-hover {
-    @apply hover:-translate-y-1 hover:shadow-premium;
+    @apply hover:-translate-y-1.5 hover:border-primary hover:shadow-premium;
   }
 
   .button-primary {
-    @apply inline-flex items-center justify-center rounded-full border border-primary bg-primary px-6 py-3 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
+    @apply inline-flex items-center justify-center rounded-full border border-primary bg-primary px-6 py-3 text-sm font-semibold text-white shadow-premium transition duration-300 hover:-translate-y-0.5 hover:brightness-95 hover:shadow-[0_16px_30px_-18px_rgba(18,166,150,0.65)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
   }
 
   .button-secondary {
-    @apply inline-flex items-center justify-center rounded-full border border-border bg-white px-6 py-3 text-sm font-semibold text-text transition duration-300 hover:-translate-y-0.5 hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
+    @apply inline-flex items-center justify-center rounded-full border border-border bg-white px-6 py-3 text-sm font-semibold text-text shadow-[0_10px_24px_-20px_rgba(16,33,39,0.6)] transition duration-300 hover:-translate-y-0.5 hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
+  }
+
+  .hero-shell {
+    @apply relative overflow-hidden;
+    min-height: min(88vh, 800px);
+  }
+
+  .hero-overlay {
+    background:
+      linear-gradient(100deg, rgba(12, 24, 28, 0.9) 8%, rgba(16, 33, 39, 0.78) 32%, rgba(18, 166, 150, 0.55) 62%, rgba(16, 33, 39, 0.28) 100%),
+      radial-gradient(circle at 92% 10%, rgba(18, 166, 150, 0.48), transparent 38%);
+  }
+
+  .hero-badge {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/40 bg-white/15 px-4 py-1.5 text-xs font-semibold tracking-[0.16em] text-white backdrop-blur-md;
+  }
+
+  .editorial-title {
+    letter-spacing: -0.03em;
+    line-height: 0.98;
+  }
+
+  .calendar-rail {
+    @apply relative overflow-hidden pl-12;
+  }
+
+  .calendar-rail::before {
+    content: "";
+    @apply absolute bottom-5 left-5 top-5 w-px bg-border;
+  }
+
+  .calendar-dot {
+    @apply absolute left-[13px] top-7 h-4 w-4 rounded-full border-2 border-primary bg-white shadow-[0_0_0_4px_rgba(18,166,150,0.12)];
   }
 
   .partners-track {

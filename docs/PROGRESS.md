@@ -4,6 +4,17 @@
 
 ### Implementado
 
+- Refactor visual global con línea editorial clínica-premium y menor uniformidad entre secciones.
+- Nueva base de componentes reutilizables: `SectionWrapper`, `DecorativeShape`, `AnimatedReveal`, `AnimatedCard` y utilitario `cn`.
+- Integración de Framer Motion para animaciones de entrada en scroll y microinteracciones de cards/FAQ.
+- Hero reforzado con gradiente dinámico, mayor impacto tipográfico y CTA secundario ghost con blur.
+- Beneficios reorganizados con jerarquía visual asimétrica (primer bloque ampliado) y variaciones entre cards.
+- Calendario actualizado con rail visual de fechas, mayor foco en badges y hover más expresivo.
+- FAQ transformado de acordeón largo a tarjetas interactivas agrupadas por temática.
+- Página de módulo mejorada con mini card del docente bajo título y sidebar sticky en desktop.
+- Home de docentes refinada con bloque destacado para dirección del programa y variaciones en cards iniciales.
+- Página de contacto transformada en bloque visual prioritario con fondo diferenciado y CTA principal reforzado.
+- Eliminación de referencias al dossier en la interfaz pública.
 - Integración de contenidos de seminarios a la capa de datos (`data/module-details.ts`) desde documentación PDF interna.
 - Corrección del error 404 en rutas de detalle de módulo (`/programa/[slug]`) por adaptación a `params` asíncronos en Next.js 16.
 - Conversión de CTAs de "Ver módulo/detalle" a estilo botón para mayor consistencia de interfaz.
@@ -15,6 +26,7 @@
 ### Validación
 
 - Verificación de estado de rutas y navegación dinámica en desarrollo local.
+- Verificación de tipos: `npx tsc --noEmit` sin errores.
 - Build no validable en este entorno del agente por restricción de red al resolver Google Fonts con `next/font`.
 
 ## 2026-02-24
@@ -81,5 +93,4 @@
 ### Pendiente
 
 - Revisar y sustituir imagen hero por asset definitivo de marca/licencia final.
-- Cargar dossier real en `public/dossier.pdf` y habilitar botón.
 - Integrar analítica de conversiones (eventos de CTA WhatsApp).

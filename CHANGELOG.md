@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Refactor visual global con identidad editorial-clínica premium (sin cambios estructurales de páginas ni contenido).
+- Hero rediseñado a pantalla completa con overlay dinámico, jerarquía tipográfica reforzada y CTA secundario estilo ghost/blur.
+- Sistema de secciones reutilizable con variaciones de fondo y shapes decorativas (`SectionWrapper`, `DecorativeShape`).
+- Integración de animaciones suaves con Framer Motion para aparición en scroll y micro-hover.
+- Sustitución del bloque FAQ por tarjetas interactivas agrupadas ("Sobre el programa" / "Sobre inscripción") con despliegue animado.
+- Mejora de páginas de módulo con mini card de docente y sidebar sticky en desktop.
+- Refuerzo visual de beneficios, calendario (línea vertical de fechas), docentes (destacado de dirección) y contacto.
+- Eliminación de toda referencia funcional y visual al dossier en la web pública.
 - Integración de contenidos reales por seminario en `data/module-details.ts` a partir de los PDFs de programa.
 - Corrección de 404 en páginas dinámicas `/programa/[slug]` (ajuste de `params` asíncronos en Next.js 16).
 - Sustitución de enlaces de detalle por botones en Home, Programa y "Otros módulos".

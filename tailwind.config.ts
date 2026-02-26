@@ -15,8 +15,8 @@ const config: Config = {
         muted: "var(--color-muted)"
       },
       boxShadow: {
-        premium: "0 12px 30px -22px rgba(18, 166, 150, 0.45)",
-        card: "0 10px 28px -24px rgba(15, 23, 42, 0.5)"
+        premium: "0 18px 42px -28px rgba(18, 166, 150, 0.5)",
+        card: "0 12px 34px -28px rgba(15, 23, 42, 0.35)"
       }
     }
   },

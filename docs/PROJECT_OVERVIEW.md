@@ -2,7 +2,7 @@
 
 ## Resumen
 
-Landing informativa para conversión a WhatsApp de Fisio Advance by Zoi, un postgrado de fisioterapia especializado en columna vertebral (presencial en Madrid, no universitario).
+Landing informativa para conversión a WhatsApp del Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje, formación presencial en Madrid (no universitaria).
 
 ## Stack
 
@@ -40,6 +40,10 @@ Relación por `speakerId`.
 - `components/site-header.tsx`
 - `components/floating-whatsapp.tsx`
 - `components/whatsapp-link.tsx`
+- `components/section-wrapper.tsx`
+- `components/animated-reveal.tsx`
+- `components/animated-card.tsx`
+- `components/faq-cards.tsx`
 
 ### Rutas
 
@@ -62,8 +66,8 @@ Relación por `speakerId`.
 
 - `public/logo-master.svg`: logo de cabecera
 - `public/hero-columna.jpg`: imagen hero relacionada con temática clínica
+- `public/modules/*.jpg`: imágenes representativas por módulo
 
 ## Notas de continuidad
 
-- El botón "Descargar dossier" está preparado pero deshabilitado.
 - Precio y horarios se mantienen como "Consultar por WhatsApp" en todo el sitio.
