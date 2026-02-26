@@ -1,4 +1,4 @@
-import { ArrowRight, Cpu, FlaskConical, Layers3 } from "lucide-react";
+import { Cpu, FlaskConical, Layers3 } from "lucide-react";
 import Link from "next/link";
 
 import { PartnersCarousel } from "@/components/partners-carousel";
@@ -59,9 +59,8 @@ export default function ProgramPage() {
                 <h2 className="mt-1 text-xl font-semibold">{module.title}</h2>
                 <p className="mt-1 text-sm text-muted">Docente: {speaker?.name ?? "Por definir"}</p>
                 <p className="mt-3 text-sm text-muted">{module.summary}</p>
-                <Link href={`/programa/${module.slug}`} className="mt-4 inline-flex items-center text-sm font-semibold text-primary hover:underline">
+                <Link href={`/programa/${module.slug}`} className="button-secondary mt-4">
                   Ver estructura del módulo
-                  <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
                 </Link>
               </article>
             );

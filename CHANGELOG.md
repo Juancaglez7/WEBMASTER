@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Integración de contenidos reales por seminario en `data/module-details.ts` a partir de los PDFs de programa.
+- Corrección de 404 en páginas dinámicas `/programa/[slug]` (ajuste de `params` asíncronos en Next.js 16).
+- Sustitución de enlaces de detalle por botones en Home, Programa y "Otros módulos".
+- Alta del nuevo partner `Gregopain` en el carrusel dinámico.
+- Descarga local de imágenes de módulos en `public/modules` y conexión por slug para mejorar carga y estabilidad.
+- Ruta privada de ingesta confirmada para documentación sensible: `private/intake/seminarios/`.
 - Renombrado de marca a "Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje · by Zoi Spine Program".
 - Integración de imágenes reales del equipo docente en Home y página de docentes.
 - Nuevo carrusel dinámico de empresas colaboradoras en Home y Programa.

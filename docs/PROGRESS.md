@@ -1,5 +1,22 @@
 # Progress Log
 
+## 2026-02-26
+
+### Implementado
+
+- Integración de contenidos de seminarios a la capa de datos (`data/module-details.ts`) desde documentación PDF interna.
+- Corrección del error 404 en rutas de detalle de módulo (`/programa/[slug]`) por adaptación a `params` asíncronos en Next.js 16.
+- Conversión de CTAs de "Ver módulo/detalle" a estilo botón para mayor consistencia de interfaz.
+- Incorporación de nuevo logo colaborador `Gregopain` al carrusel dinámico de partners.
+- Descarga y optimización local de imágenes representativas por módulo en `public/modules/`.
+- Sustitución de imágenes remotas por rutas locales para mejorar tiempos de carga y evitar dependencia externa.
+- Consolidación del flujo de ingesta privada para PDFs en `private/intake/seminarios/` (no público, excluido de Git).
+
+### Validación
+
+- Verificación de estado de rutas y navegación dinámica en desarrollo local.
+- Build no validable en este entorno del agente por restricción de red al resolver Google Fonts con `next/font`.
+
 ## 2026-02-24
 
 ### Implementado

@@ -10,17 +10,18 @@ import { speakers } from "@/data/speakers";
 import { ctaByIndex } from "@/lib/whatsapp";
 
 type ModulePageProps = {
-  params: {
+  params: Promise<{
     slug: string;
-  };
+  }>;
 };
 
 export function generateStaticParams() {
   return modules.map((module) => ({ slug: module.slug }));
 }
 
-export default function ModulePage({ params }: ModulePageProps) {
-  const currentModule = modules.find((module) => module.slug === params.slug);
+export default async function ModulePage({ params }: ModulePageProps) {
+  const { slug } = await params;
+  const currentModule = modules.find((module) => module.slug === slug);
 
   if (!currentModule) {
     notFound();
@@ -94,7 +95,7 @@ export default function ModulePage({ params }: ModulePageProps) {
             <article key={module.slug} className="surface-card surface-card-hover p-5">
               <p className="text-sm font-semibold text-primary">{module.dates}</p>
               <h3 className="mt-1 text-lg font-semibold">{module.title}</h3>
-              <Link href={`/programa/${module.slug}`} className="mt-3 inline-flex text-sm font-semibold text-primary hover:underline">
+              <Link href={`/programa/${module.slug}`} className="button-secondary mt-3">
                 Ver detalle
               </Link>
             </article>

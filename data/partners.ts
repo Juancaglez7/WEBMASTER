@@ -3,5 +3,6 @@ export const partners = [
   { name: "Storz Medical", logo: "/partners/storz-medical.png" },
   { name: "Mindray", logo: "/partners/mindray.png" },
   { name: "Helios Medical", logo: "/partners/helios-medical.png" },
-  { name: "EPI", logo: "/partners/epi.PNG" }
+  { name: "EPI", logo: "/partners/epi.PNG" },
+  { name: "Gregopain", logo: "/partners/gregopain.WEBP" }
 ];
