@@ -4,6 +4,7 @@ node_modules
 .env.local
 .DS_Store
 .vercel
+*.tsbuildinfo
 
 # Private intake files (do not publish)
 /private/
