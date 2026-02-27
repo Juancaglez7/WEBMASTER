@@ -96,19 +96,6 @@ main {
     line-height: 0.98;
   }
 
-  .calendar-rail {
-    @apply relative overflow-hidden pl-12;
-  }
-
-  .calendar-rail::before {
-    content: "";
-    @apply absolute bottom-5 left-5 top-5 w-px bg-border;
-  }
-
-  .calendar-dot {
-    @apply absolute left-[13px] top-7 h-4 w-4 rounded-full border-2 border-primary bg-white shadow-[0_0_0_4px_rgba(18,166,150,0.12)];
-  }
-
   .partners-track {
     @apply flex min-w-max gap-3;
     animation: partners-scroll 28s linear infinite;

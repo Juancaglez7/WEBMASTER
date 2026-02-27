@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Refinado del bloque de partners en dos niveles: panel estático de principales (EPI, Helios, Storz) + carrusel homogéneo para resto de colaboradores.
+- Incorporación de nuevos logos de colaboradores (`Docsave`, `Evophis`) en `data/partners.ts`.
+- Actualización del logo de cabecera a `Zoi Institute` y reorganización del asset en `public/branding/zoi-institute.jpeg`.
+- Refactor del bloque "Calendario de módulos" en Home a grid editorial cohesionado dentro de contenedor blanco (sin timeline).
 - Refactor visual global con identidad editorial-clínica premium (sin cambios estructurales de páginas ni contenido).
 - Hero rediseñado a pantalla completa con overlay dinámico, jerarquía tipográfica reforzada y CTA secundario estilo ghost/blur.
 - Sistema de secciones reutilizable con variaciones de fondo y shapes decorativas (`SectionWrapper`, `DecorativeShape`).

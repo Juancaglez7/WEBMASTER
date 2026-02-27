@@ -4,5 +4,7 @@ export const partners = [
   { name: "Mindray", logo: "/partners/mindray.png" },
   { name: "Helios Medical", logo: "/partners/helios-medical.png" },
   { name: "EPI", logo: "/partners/epi.PNG" },
-  { name: "Gregopain", logo: "/partners/gregopain.WEBP" }
+  { name: "Gregopain", logo: "/partners/gregopain.WEBP" },
+  { name: "Docsave", logo: "/partners/docsave.PNG" },
+  { name: "Evophis", logo: "/partners/evophis.PNG" }
 ];

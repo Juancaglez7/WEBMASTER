@@ -64,9 +64,10 @@ Relación por `speakerId`.
 
 ## Assets
 
-- `public/logo-master.svg`: logo de cabecera
+- `public/branding/zoi-institute.jpeg`: logo de cabecera
 - `public/hero-columna.jpg`: imagen hero relacionada con temática clínica
 - `public/modules/*.jpg`: imágenes representativas por módulo
+- `public/partners/*`: logos de empresas colaboradoras
 
 ## Notas de continuidad
 

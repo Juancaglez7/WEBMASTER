@@ -17,11 +17,11 @@ export function SiteHeader() {
       <div className="container-shell flex h-20 items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-3" aria-label="Ir al inicio">
           <Image
-            src="/logo-master.svg"
-            alt="Logo del posgrado"
+            src="/branding/zoi-institute.jpeg"
+            alt="Logo Zoi Institute"
             width={64}
             height={64}
-            className="h-12 w-12 rounded-2xl border border-border/90 bg-surface p-1.5 shadow-card sm:h-14 sm:w-14"
+            className="h-12 w-12 rounded-2xl border border-border bg-white object-cover shadow-card sm:h-14 sm:w-14"
             priority
           />
           <span className="hidden text-xs font-semibold uppercase tracking-[0.14em] text-muted lg:inline">by Zoi Spine Program</span>

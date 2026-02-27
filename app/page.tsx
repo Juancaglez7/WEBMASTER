@@ -1,4 +1,4 @@
-import { ArrowRight, CalendarClock, CheckCircle2, Cpu, GraduationCap, MapPin, Microscope, ShieldCheck, Stethoscope } from "lucide-react";
+import { ArrowRight, CheckCircle2, Cpu, GraduationCap, MapPin, Microscope, ShieldCheck, Stethoscope } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -86,6 +86,23 @@ const enrollmentFaqs = [
     answer: "Todo el proceso se gestiona por WhatsApp para una atención directa y personalizada."
   }
 ];
+
+const monthShort: Record<string, string> = {
+  Noviembre: "NOV",
+  Diciembre: "DIC",
+  Enero: "ENE",
+  Febrero: "FEB",
+  Marzo: "MAR",
+  Abril: "ABR",
+  Mayo: "MAY"
+};
+
+const formatModuleDateLabel = (dates: string) => {
+  const normalized = dates.replace(/-/g, "–");
+  const [range, month, year] = normalized.split(" ");
+  const shortMonth = monthShort[month] ?? month?.toUpperCase();
+  return `${range} ${shortMonth} ${year}`.trim();
+};
 
 export default function HomePage() {
   const director = speakers.find((speaker) => speaker.role.toLowerCase().includes("director del programa"));
@@ -180,7 +197,7 @@ export default function HomePage() {
         <PartnersCarousel title="Tecnología y colaboradores del programa" />
       </SectionWrapper>
 
-      <SectionWrapper id="calendario" tone="mint" pattern>
+      <SectionWrapper id="calendario" tone="mint" pattern className="py-10 sm:py-12">
         <div className="flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-end">
           <AnimatedReveal>
             <h2 className="editorial-title text-4xl font-bold tracking-tight sm:text-5xl">Calendario de módulos</h2>
@@ -190,27 +207,28 @@ export default function HomePage() {
             Ver programa completo
           </Link>
         </div>
-        <div className="mt-8 grid gap-4 lg:grid-cols-2">
-          {modules.map((module, index) => {
-            const speaker = speakers.find((item) => item.id === module.speakerId);
-            return (
-              <AnimatedCard key={module.slug} delay={index * 0.03}>
-                <article className="surface-card surface-card-hover calendar-rail h-full p-5">
-                  <span className="calendar-dot" aria-hidden="true" />
-                  <p className="inline-flex items-center rounded-full border border-border bg-surface px-2.5 py-1 text-xs font-semibold text-muted">
-                    <CalendarClock className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
-                    {module.dates}
-                  </p>
-                  <h3 className="mt-3 text-xl font-semibold">{module.title}</h3>
-                  <p className="mt-1 text-sm text-muted">Docente: {speaker?.name ?? "Por definir"}</p>
-                  <p className="mt-3 text-sm text-muted">{module.summary}</p>
-                  <Link href={`/programa/${module.slug}`} className="button-secondary mt-4">
-                    Ver detalle del módulo
-                  </Link>
-                </article>
-              </AnimatedCard>
-            );
-          })}
+        <div className="mt-8 rounded-[30px] border border-border bg-white p-4 shadow-card sm:p-6">
+          <div className="grid gap-x-4 gap-y-6 lg:grid-cols-2">
+            {modules.map((module, index) => {
+              const speaker = speakers.find((item) => item.id === module.speakerId);
+              const isFirstRow = index < 2;
+              return (
+                <AnimatedCard key={module.slug} delay={index * 0.03}>
+                  <article className={`surface-card surface-card-hover h-full ${isFirstRow ? "p-7 sm:min-h-[260px] sm:p-8" : "p-6 sm:p-7"}`}>
+                    <p className="text-xs font-semibold uppercase tracking-[0.11em] text-muted">
+                      Módulo {index + 1} · {formatModuleDateLabel(module.dates)}
+                    </p>
+                    <h3 className="mt-4 text-xl font-semibold">{module.title}</h3>
+                    <p className="mt-1 text-sm text-muted">Docente: {speaker?.name ?? "Por definir"}</p>
+                    <p className="mt-3 text-sm text-muted">{module.summary}</p>
+                    <Link href={`/programa/${module.slug}`} className="button-secondary mt-4">
+                      Ver detalle del módulo
+                    </Link>
+                  </article>
+                </AnimatedCard>
+              );
+            })}
+          </div>
         </div>
       </SectionWrapper>
 
@@ -295,4 +313,3 @@ export default function HomePage() {
     </div>
   );
 }
-

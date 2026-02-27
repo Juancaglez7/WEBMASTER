@@ -4,6 +4,10 @@
 
 ### Implementado
 
+- Refactor del bloque de partners con jerarquía en dos niveles: principales estáticos y carrusel secundario de colaboradores.
+- Integración de nuevos colaboradores `Docsave` y `Evophis` en el carrusel.
+- Sustitución del logo de cabecera por `Zoi Institute` y reorganización de assets en `public/branding/`.
+- Replanteamiento del bloque "Calendario de módulos" hacia un layout editorial en grid con mayor coherencia visual y legibilidad.
 - Refactor visual global con línea editorial clínica-premium y menor uniformidad entre secciones.
 - Nueva base de componentes reutilizables: `SectionWrapper`, `DecorativeShape`, `AnimatedReveal`, `AnimatedCard` y utilitario `cn`.
 - Integración de Framer Motion para animaciones de entrada en scroll y microinteracciones de cards/FAQ.
