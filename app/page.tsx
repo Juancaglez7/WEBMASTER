@@ -129,7 +129,7 @@ export default function HomePage() {
               <br />
               y Abordaje Clínico del Neuroeje
             </h1>
-            <p className="mt-3 text-sm font-semibold uppercase tracking-[0.16em] text-white/85">by Zoi Spine Program</p>
+            <p className="mt-3 text-sm font-semibold uppercase tracking-[0.16em] text-white/85">Zoi Institute</p>
             <p className="mt-6 max-w-xl text-base text-white/90 sm:text-lg">
               Formación presencial para fisioterapeutas con enfoque clínico avanzado, tecnología aplicada y metodología orientada a resultados.
             </p>

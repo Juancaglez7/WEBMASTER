@@ -4,6 +4,7 @@
 
 ### Implementado
 
+- Sustitución del texto visible `by Zoi Spine Program` por `Zoi Institute` en hero, cabecera y footer, además de actualización del `metadata.title`.
 - Nueva sección `Sede del programa` en Home, insertada entre calendario y equipo docente, con dirección, mapa responsive y CTA a Google Maps.
 - Ajuste de copy visible para eliminar referencias a “posgrado no universitario” y mantener la nomenclatura unificada como “posgrado”.
 - Sustitución del fade por overlays del carrusel de colaboradores por una solución con `mask-image` en viewport para evitar cortes y líneas en bordes.

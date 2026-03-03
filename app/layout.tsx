@@ -20,7 +20,7 @@ const headingFont = Inter_Tight({
 });
 
 export const metadata: Metadata = {
-  title: "Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje | by Zoi Spine Program",
+  title: "Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje | Zoi Institute",
   description:
     "Formación presencial para fisioterapeutas enfocada en tratamientos de columna vertebral y aplicabilidad clínica."
 };
@@ -48,7 +48,7 @@ export default function RootLayout({
         <main>{children}</main>
         <footer className="border-t border-border bg-white">
           <div className="container-shell flex flex-col gap-3 py-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
-            <p>Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje · by Zoi Spine Program.</p>
+            <p>Posgrado en Fisioterapia Integrativa y Abordaje Clínico del Neuroeje · Zoi Institute.</p>
             <div className="flex items-center gap-4">
               <Link href="/privacidad" className="hover:text-primary">
                 Privacidad

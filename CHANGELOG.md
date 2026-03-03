@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Sustitución de las referencias visibles `by Zoi Spine Program` por `Zoi Institute` en hero, cabecera, metadata y footer.
 - Nueva sección `Sede del programa` en Home con dirección de Helios Electromedicina, mapa responsive embebido y CTA a Google Maps.
 - Eliminación de referencias visibles a “posgrado no universitario” para unificar el copy simplemente como “posgrado”.
 - Corrección técnica del fade del carrusel de “Otras marcas colaboradoras” usando `mask-image` en el viewport para evitar cortes visibles en bordes.
