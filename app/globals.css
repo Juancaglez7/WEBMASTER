@@ -97,7 +97,7 @@ main {
   }
 
   .partners-track {
-    @apply flex min-w-max gap-3;
+    @apply flex min-w-max gap-3 overflow-visible;
     animation: partners-scroll 28s linear infinite;
   }
 

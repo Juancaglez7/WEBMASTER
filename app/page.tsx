@@ -111,12 +111,10 @@ export default function HomePage() {
   return (
     <div>
       <section className="hero-shell border-b border-border/60">
-        <Image
-          src="/hero-columna.jpg"
-          alt="Fisioterapeuta realizando valoración clínica de columna"
-          fill
-          priority
-          className="object-cover object-center"
+        <div
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: "url('/hero-home.jpg')" }}
+          aria-hidden="true"
         />
         <div className="hero-overlay absolute inset-0" aria-hidden="true" />
         <div className="container-shell relative flex min-h-[inherit] items-center py-14 sm:py-20">

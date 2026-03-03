@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { CSSProperties } from "react";
 
 import { partners } from "@/data/partners";
 
@@ -11,6 +12,9 @@ export function PartnersCarousel({ title = "Marcas colaboradoras" }: PartnersCar
   const primaryPartners = partners.filter((partner) => primaryPartnerNames.includes(partner.name.toLowerCase()));
   const otherPartners = partners.filter((partner) => !primaryPartnerNames.includes(partner.name.toLowerCase()));
   const duplicated = [...otherPartners, ...otherPartners];
+  const fadeStyle = {
+    "--partners-bg": "247,250,249"
+  } as CSSProperties;
 
   return (
     <section className="surface-card overflow-hidden border-primary/20 bg-gradient-to-br from-white via-surface to-white px-4 py-6 sm:px-6 sm:py-7">
@@ -40,14 +44,26 @@ export function PartnersCarousel({ title = "Marcas colaboradoras" }: PartnersCar
       </div>
 
       <p className="mb-1 mt-8 text-[10px] font-medium uppercase tracking-[0.11em] text-muted/70">Otras marcas colaboradoras</p>
-      <div className="relative mt-5 overflow-hidden">
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 bg-gradient-to-r from-white to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-white to-transparent" />
+      <div className="relative mt-5 overflow-hidden py-3 sm:py-4" style={fadeStyle}>
+        <div
+          className="pointer-events-none absolute inset-y-0 left-0 z-10 w-[100px] sm:w-[120px]"
+          style={{
+            background:
+              "linear-gradient(to right, rgba(var(--partners-bg),0.98) 0%, rgba(var(--partners-bg),0.98) 8%, rgba(var(--partners-bg),0.84) 42%, rgba(var(--partners-bg),0) 100%)"
+          }}
+        />
+        <div
+          className="pointer-events-none absolute inset-y-0 right-0 z-10 w-[100px] sm:w-[120px]"
+          style={{
+            background:
+              "linear-gradient(to left, rgba(var(--partners-bg),0.98) 0%, rgba(var(--partners-bg),0.98) 8%, rgba(var(--partners-bg),0.84) 42%, rgba(var(--partners-bg),0) 100%)"
+          }}
+        />
         <div className="partners-track">
           {duplicated.map((partner, index) => (
             <article
               key={`${partner.name}-${index}`}
-              className="flex h-20 w-40 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface px-4 shadow-[0_10px_22px_-22px_rgba(16,33,39,0.45)] transition duration-300 hover:-translate-y-0.5"
+              className="relative z-[1] flex h-20 w-40 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface px-4 shadow-[0_10px_22px_-22px_rgba(16,33,39,0.45)] transition duration-300 hover:z-10 hover:-translate-y-0.5"
               aria-label={partner.name}
             >
               <Image

@@ -4,9 +4,13 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Actualización del hero de Home con nuevo asset optimizado `public/hero-home.jpg` usando fondo visual estable para escritorio y móvil.
+- Sustitución del logo de cabecera por `public/branding/zoi-institute-v2.jpeg`.
+- Sustitución de `Evophis` a SVG y alta del nuevo colaborador `BPS` en el carrusel.
+- Corrección del naming del docente `Xavi Grevol`.
 - Refinado del bloque de partners en dos niveles: panel estático de principales (EPI, Helios, Storz) + carrusel homogéneo para resto de colaboradores.
 - Incorporación de nuevos logos de colaboradores (`Docsave`, `Evophis`) en `data/partners.ts`.
-- Actualización del logo de cabecera a `Zoi Institute` y reorganización del asset en `public/branding/zoi-institute.jpeg`.
+- Actualización del logo de cabecera a `Zoi Institute` y reorganización del asset en `public/branding/zoi-institute-v2.jpeg`.
 - Refactor del bloque "Calendario de módulos" en Home a grid editorial cohesionado dentro de contenedor blanco (sin timeline).
 - Refactor visual global con identidad editorial-clínica premium (sin cambios estructurales de páginas ni contenido).
 - Hero rediseñado a pantalla completa con overlay dinámico, jerarquía tipográfica reforzada y CTA secundario estilo ghost/blur.

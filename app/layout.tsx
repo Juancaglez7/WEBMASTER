@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Manrope } from "next/font/google";
+import { Inter, Inter_Tight } from "next/font/google";
 import Link from "next/link";
 
 import { FloatingWhatsApp } from "@/components/floating-whatsapp";
@@ -7,13 +7,15 @@ import { SiteHeader } from "@/components/site-header";
 
 import "./globals.css";
 
-const bodyFont = Manrope({
+const bodyFont = Inter({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-body"
 });
 
-const headingFont = Fraunces({
+const headingFont = Inter_Tight({
   subsets: ["latin"],
+  weight: ["600", "700"],
   variable: "--font-heading"
 });
 
@@ -32,8 +34,15 @@ export default function RootLayout({
     <html lang="es">
       <body className={`${bodyFont.variable} ${headingFont.variable} min-h-screen font-sans`}>
         <style>{`
-          h1,h2,h3,h4,.font-heading { font-family: var(--font-heading), sans-serif; }
-          body,.font-body { font-family: var(--font-body), sans-serif; }
+          h1,h2,h3,h4,.font-heading {
+            font-family: var(--font-heading), sans-serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+          }
+          body,p,span,button,a,li,.font-body {
+            font-family: var(--font-body), sans-serif;
+          }
         `}</style>
         <SiteHeader />
         <main>{children}</main>

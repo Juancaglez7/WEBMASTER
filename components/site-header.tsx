@@ -17,7 +17,7 @@ export function SiteHeader() {
       <div className="container-shell flex h-20 items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-3" aria-label="Ir al inicio">
           <Image
-            src="/branding/zoi-institute.jpeg"
+            src="/branding/zoi-institute-v2.jpeg"
             alt="Logo Zoi Institute"
             width={64}
             height={64}

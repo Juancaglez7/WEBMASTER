@@ -6,5 +6,6 @@ export const partners = [
   { name: "EPI", logo: "/partners/epi.PNG" },
   { name: "Gregopain", logo: "/partners/gregopain.WEBP" },
   { name: "Docsave", logo: "/partners/docsave.PNG" },
-  { name: "Evophis", logo: "/partners/evophis.PNG" }
+  { name: "Evophis", logo: "/partners/evophis.svg" },
+  { name: "BPS", logo: "/partners/bps.png" }
 ];

@@ -4,6 +4,10 @@
 
 ### Implementado
 
+- Actualización del hero de Home con nuevo asset optimizado `public/hero-home.jpg` y render estable en fondo de hero.
+- Sustitución del logo principal por `public/branding/zoi-institute-v2.jpeg`.
+- Sustitución del logo colaborador `Evophis` por versión SVG y alta del nuevo colaborador `BPS`.
+- Corrección del naming de docente: `Xavi Grevol`.
 - Refactor del bloque de partners con jerarquía en dos niveles: principales estáticos y carrusel secundario de colaboradores.
 - Integración de nuevos colaboradores `Docsave` y `Evophis` en el carrusel.
 - Sustitución del logo de cabecera por `Zoi Institute` y reorganización de assets en `public/branding/`.

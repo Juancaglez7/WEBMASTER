@@ -11,7 +11,7 @@ export const speakers: Speaker[] = [
   },
   {
     id: "xavi-grevol",
-    name: "Xavi Grevoll",
+    name: "Xavi Grevol",
     role: "Especialista en terapia manual NMSK",
     bio: "Fisioterapeuta especializado en terapia manual contemporánea y abordaje neuromusculoesquelético basado en evidencia. Creador de Thrust n Go y docente en programas de referencia en España y Latinoamérica, destaca por su claridad docente y aplicabilidad clínica inmediata.",
     image: "/speakers/xavi_grevol.png",

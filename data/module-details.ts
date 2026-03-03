@@ -54,7 +54,7 @@ export const moduleDetails: Record<string, ModuleDetail> = {
     ...baseDetail,
     image: "/modules/terapia-manual.jpg",
     intro:
-      "Seminario 2 (Xavi Grevoll). Terapia manual y manipulación vertebral con enfoque neurofisiológico y biomecánico, integrando puntos gatillo y punción seca cuando esté indicado.",
+      "Seminario 2 (Xavi Grevol). Terapia manual y manipulación vertebral con enfoque neurofisiológico y biomecánico, integrando puntos gatillo y punción seca cuando esté indicado.",
     objectives: [
       "Entender cuándo, por qué y para qué manipular en paciente vertebral.",
       "Aplicar técnicas HVLA con seguridad, precisión y criterio de indicación.",

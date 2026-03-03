@@ -39,8 +39,8 @@ Relación entre módulos y docentes por `speakerId`.
 
 ## Assets principales
 
-- Logo de cabecera: `public/branding/zoi-institute.jpeg`
-- Imagen hero home: `public/hero-columna.jpg`
+- Logo de cabecera: `public/branding/zoi-institute-v2.jpeg`
+- Imagen hero home: `public/hero-home.jpg`
 - Imágenes de módulos: `public/modules/*.jpg`
 - Logos de colaboradores: `public/partners/*`
 
