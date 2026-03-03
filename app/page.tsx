@@ -5,6 +5,7 @@ import Link from "next/link";
 import { AnimatedCard } from "@/components/animated-card";
 import { AnimatedReveal } from "@/components/animated-reveal";
 import { FaqCards } from "@/components/faq-cards";
+import { LocationSection } from "@/components/location-section";
 import { PartnersCarousel } from "@/components/partners-carousel";
 import { SectionWrapper } from "@/components/section-wrapper";
 import { WhatsAppLink } from "@/components/whatsapp-link";
@@ -47,8 +48,8 @@ const benefits = [
 
 const programFaqs = [
   {
-    question: "¿Este posgrado es universitario?",
-    answer: "No. Es una formación de especialización profesional para fisioterapeutas, con enfoque práctico presencial."
+    question: "¿A quién va dirigido este posgrado?",
+    answer: "Está dirigido a fisioterapeutas que buscan una formación de especialización profesional con enfoque práctico presencial."
   },
   {
     question: "¿Dónde se imparte?",
@@ -160,7 +161,7 @@ export default function HomePage() {
         <AnimatedReveal className="max-w-4xl">
           <h2 className="editorial-title text-4xl font-bold tracking-tight sm:text-5xl">Una formación clínica con enfoque real de consulta</h2>
           <p className="mt-4 text-muted">
-            Este posgrado no universitario está diseñado para fisioterapeutas que buscan elevar su capacidad de valoración e intervención en columna y neuroeje.
+            Este posgrado está diseñado para fisioterapeutas que buscan elevar su capacidad de valoración e intervención en columna y neuroeje.
           </p>
           <p className="mt-3 text-muted">
             La propuesta combina razonamiento clínico, tecnología de última generación y práctica guiada para consolidar un criterio terapéutico robusto.
@@ -229,6 +230,8 @@ export default function HomePage() {
           </div>
         </div>
       </SectionWrapper>
+
+      <LocationSection />
 
       <SectionWrapper tone="white">
         <AnimatedReveal>

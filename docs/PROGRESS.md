@@ -4,6 +4,9 @@
 
 ### Implementado
 
+- Nueva sección `Sede del programa` en Home, insertada entre calendario y equipo docente, con dirección, mapa responsive y CTA a Google Maps.
+- Ajuste de copy visible para eliminar referencias a “posgrado no universitario” y mantener la nomenclatura unificada como “posgrado”.
+- Sustitución del fade por overlays del carrusel de colaboradores por una solución con `mask-image` en viewport para evitar cortes y líneas en bordes.
 - Actualización del hero de Home con nuevo asset optimizado `public/hero-home.jpg` y render estable en fondo de hero.
 - Sustitución del logo principal por `public/branding/zoi-institute-v2.jpeg`.
 - Sustitución del logo colaborador `Evophis` por versión SVG y alta del nuevo colaborador `BPS`.

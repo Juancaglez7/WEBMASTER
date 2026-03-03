@@ -101,6 +101,20 @@ main {
     animation: partners-scroll 28s linear infinite;
   }
 
+  .partners-viewport {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, black 84px, black calc(100% - 84px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, black 84px, black calc(100% - 84px), transparent 100%);
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+  }
+
+  @media (max-width: 639px) {
+    .partners-viewport {
+      -webkit-mask-image: linear-gradient(to right, transparent 0, black 72px, black calc(100% - 72px), transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0, black 72px, black calc(100% - 72px), transparent 100%);
+    }
+  }
+
   .partners-track:hover {
     animation-play-state: paused;
   }

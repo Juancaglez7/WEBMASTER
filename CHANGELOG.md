@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Nueva sección `Sede del programa` en Home con dirección de Helios Electromedicina, mapa responsive embebido y CTA a Google Maps.
+- Eliminación de referencias visibles a “posgrado no universitario” para unificar el copy simplemente como “posgrado”.
+- Corrección técnica del fade del carrusel de “Otras marcas colaboradoras” usando `mask-image` en el viewport para evitar cortes visibles en bordes.
 - Actualización del hero de Home con nuevo asset optimizado `public/hero-home.jpg` usando fondo visual estable para escritorio y móvil.
 - Sustitución del logo de cabecera por `public/branding/zoi-institute-v2.jpeg`.
 - Sustitución de `Evophis` a SVG y alta del nuevo colaborador `BPS` en el carrusel.

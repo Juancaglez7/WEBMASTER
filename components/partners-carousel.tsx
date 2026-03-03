@@ -1,5 +1,4 @@
 import Image from "next/image";
-import type { CSSProperties } from "react";
 
 import { partners } from "@/data/partners";
 
@@ -12,9 +11,6 @@ export function PartnersCarousel({ title = "Marcas colaboradoras" }: PartnersCar
   const primaryPartners = partners.filter((partner) => primaryPartnerNames.includes(partner.name.toLowerCase()));
   const otherPartners = partners.filter((partner) => !primaryPartnerNames.includes(partner.name.toLowerCase()));
   const duplicated = [...otherPartners, ...otherPartners];
-  const fadeStyle = {
-    "--partners-bg": "247,250,249"
-  } as CSSProperties;
 
   return (
     <section className="surface-card overflow-hidden border-primary/20 bg-gradient-to-br from-white via-surface to-white px-4 py-6 sm:px-6 sm:py-7">
@@ -44,21 +40,7 @@ export function PartnersCarousel({ title = "Marcas colaboradoras" }: PartnersCar
       </div>
 
       <p className="mb-1 mt-8 text-[10px] font-medium uppercase tracking-[0.11em] text-muted/70">Otras marcas colaboradoras</p>
-      <div className="relative mt-5 overflow-hidden py-3 sm:py-4" style={fadeStyle}>
-        <div
-          className="pointer-events-none absolute inset-y-0 left-0 z-10 w-[100px] sm:w-[120px]"
-          style={{
-            background:
-              "linear-gradient(to right, rgba(var(--partners-bg),0.98) 0%, rgba(var(--partners-bg),0.98) 8%, rgba(var(--partners-bg),0.84) 42%, rgba(var(--partners-bg),0) 100%)"
-          }}
-        />
-        <div
-          className="pointer-events-none absolute inset-y-0 right-0 z-10 w-[100px] sm:w-[120px]"
-          style={{
-            background:
-              "linear-gradient(to left, rgba(var(--partners-bg),0.98) 0%, rgba(var(--partners-bg),0.98) 8%, rgba(var(--partners-bg),0.84) 42%, rgba(var(--partners-bg),0) 100%)"
-          }}
-        />
+      <div className="partners-viewport relative mt-5 overflow-hidden py-3 sm:py-4">
         <div className="partners-track">
           {duplicated.map((partner, index) => (
             <article
