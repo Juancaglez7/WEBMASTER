@@ -158,15 +158,31 @@ export default function HomePage() {
       </section>
 
       <SectionWrapper tone="white" pattern shape>
-        <AnimatedReveal className="max-w-4xl">
-          <h2 className="editorial-title text-4xl font-bold tracking-tight sm:text-5xl">Una formación clínica con enfoque real de consulta</h2>
-          <p className="mt-4 text-muted">
-            Este posgrado está diseñado para fisioterapeutas que buscan elevar su capacidad de valoración e intervención en columna y neuroeje.
-          </p>
-          <p className="mt-3 text-muted">
-            La propuesta combina razonamiento clínico, tecnología de última generación y práctica guiada para consolidar un criterio terapéutico robusto.
-          </p>
-        </AnimatedReveal>
+        <div className="grid gap-6 lg:grid-cols-[1.05fr_1fr] lg:items-center">
+          <AnimatedReveal>
+            <h2 className="editorial-title text-4xl font-bold tracking-tight sm:text-5xl">Una formación clínica con enfoque real de consulta</h2>
+            <p className="mt-4 text-muted">
+              Este posgrado está diseñado para fisioterapeutas que buscan elevar su capacidad de valoración e intervención en columna y neuroeje.
+            </p>
+            <p className="mt-3 text-muted">
+              La propuesta combina razonamiento clínico, tecnología de última generación y práctica guiada para consolidar un criterio terapéutico robusto.
+            </p>
+            <p className="mt-4 text-sm font-medium text-muted">Formación práctica, clínica y aplicada en entorno profesional real.</p>
+          </AnimatedReveal>
+          <AnimatedReveal delay={0.08}>
+            <article className="surface-card overflow-hidden border-primary/20 bg-white p-2">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-border bg-surface">
+                <Image
+                  src="/editorial/course/bloque-practica-01.jpg"
+                  alt="Práctica clínica aplicada durante una sesión formativa del posgrado"
+                  fill
+                  className="object-cover"
+                  sizes="(min-width: 1024px) 45vw, 100vw"
+                />
+              </div>
+            </article>
+          </AnimatedReveal>
+        </div>
       </SectionWrapper>
 
       <SectionWrapper tone="mist" pattern>
@@ -229,6 +245,22 @@ export default function HomePage() {
             })}
           </div>
         </div>
+      </SectionWrapper>
+
+      <SectionWrapper tone="white" className="py-8 sm:py-10">
+        <AnimatedReveal>
+          <div className="surface-card overflow-hidden border-primary/20 bg-white p-2">
+            <div className="relative aspect-[16/7] overflow-hidden rounded-2xl border border-border bg-surface">
+              <Image
+                src="/editorial/course/franja-clinica-01.jpg"
+                alt="Entorno formativo presencial con casos clínicos reales"
+                fill
+                className="object-cover"
+                sizes="100vw"
+              />
+            </div>
+          </div>
+        </AnimatedReveal>
       </SectionWrapper>
 
       <LocationSection />

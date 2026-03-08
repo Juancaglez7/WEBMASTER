@@ -8,7 +8,7 @@
 
 ## P1
 
-- Integrar analítica (GA4, Pixel o equivalente) para eventos:
+- Integrar analítica (GA4, Pixel o equivalente) para eventos
   - clic CTA hero
   - clic CTA flotante
   - clic CTA sección final

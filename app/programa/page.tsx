@@ -1,4 +1,5 @@
 import { Cpu, FlaskConical, Layers3 } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 
 import { AnimatedCard } from "@/components/animated-card";
@@ -39,6 +40,15 @@ export default function ProgramPage() {
             <p className="mt-5 max-w-3xl text-muted sm:text-lg">
               Un recorrido intensivo, presencial y clínicamente orientado para fisioterapeutas que buscan profundizar en columna y neuroeje con criterios de alta precisión.
             </p>
+            <div className="relative mt-6 aspect-[16/9] overflow-hidden rounded-2xl border border-border bg-surface">
+              <Image
+                src="/editorial/course/apoyo-tecnologia-01.jpg"
+                alt="Aplicación de tecnología clínica en una sesión práctica del programa"
+                fill
+                className="object-cover"
+                sizes="(min-width: 1024px) 80vw, 100vw"
+              />
+            </div>
           </div>
         </AnimatedReveal>
 
@@ -100,4 +110,3 @@ export default function ProgramPage() {
     </div>
   );
 }
-

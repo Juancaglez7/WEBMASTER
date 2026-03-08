@@ -7,5 +7,6 @@ export const partners = [
   { name: "Gregopain", logo: "/partners/gregopain.WEBP" },
   { name: "Docsave", logo: "/partners/docsave.PNG" },
   { name: "Evophis", logo: "/partners/evophis.svg" },
-  { name: "BPS", logo: "/partners/bps.png" }
+  { name: "BPS", logo: "/partners/bps.png" },
+  { name: "Kaun Medical", logo: "/partners/kaun-medical-negro.png" }
 ];
